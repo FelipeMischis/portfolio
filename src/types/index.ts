@@ -26,3 +26,38 @@ export interface Command {
   description: string;
   run: (args: string[], ctx: CommandContext) => void;
 }
+
+export interface Project {
+  id: string;
+  title: string;
+  year: string;
+  role: string;
+  award?: string; // el "?" lo hace opcional
+  summary: string;
+  highlights: string[];
+  stack: string[];
+}
+
+export interface StackGroup {
+  title: string;
+  items: string[];
+}
+
+export interface Education {
+  title: string;
+  place: string;
+  period: string;
+}
+
+export interface Experience {
+  role: string;
+  place: string;
+  period: string;
+  points: string[];
+}
+
+export interface LabItem {
+  title: string;
+  description: string;
+  stack: string[];
+}

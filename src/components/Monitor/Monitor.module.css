@@ -35,6 +35,8 @@
 
 .content {
   position: relative;
+  max-height: 560px;
+  overflow-y: auto;
   padding: 28px;
 }
 

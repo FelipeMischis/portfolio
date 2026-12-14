@@ -3,7 +3,11 @@ import type { ReactNode } from "react";
 import Monitor from "./components/Monitor/Monitor";
 import Keyboard from "./components/Keyboard/Keyboard";
 import Home from "./components/sections/Home";
-import Placeholder from "./components/sections/Placeholder";
+import About from "./components/sections/About";
+import Projects from "./components/sections/Projects";
+import Lab from "./components/sections/Lab";
+import Stack from "./components/sections/Stack";
+import Contact from "./components/sections/Contact";
 import type { SectionId } from "./types";
 
 function App() {
@@ -11,11 +15,11 @@ function App() {
 
   const views: Record<SectionId, ReactNode> = {
     home: <Home onNavigate={setSection} />,
-    about: <Placeholder title="About" />,
-    projects: <Placeholder title="Projects" />,
-    lab: <Placeholder title="Lab" />,
-    stack: <Placeholder title="Stack" />,
-    contact: <Placeholder title="Contact" />,
+    about: <About />,
+    projects: <Projects />,
+    lab: <Lab />,
+    stack: <Stack />,
+    contact: <Contact />,
   };
 
   return (
