@@ -1,0 +1,95 @@
+.prompt {
+  margin: 0 0 8px;
+  color: #9aa6ff;
+  font-size: 18px;
+}
+
+.title {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: clamp(18px, 4.5vw, 34px);
+  line-height: 1.4;
+}
+
+.cursor {
+  display: inline-block;
+  width: 0.55em;
+  height: 1em;
+  margin-left: 8px;
+  vertical-align: middle;
+  background: var(--accent);
+  animation: blink 1s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.role {
+  margin: 10px 0 22px;
+  font-size: 24px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px 14px;
+  border: 1px solid rgba(154, 166, 255, 0.35);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.label {
+  color: #9aa6ff;
+  font-size: 16px;
+}
+
+.value {
+  font-size: 30px;
+  font-weight: normal;
+}
+
+.small {
+  color: #9aa6ff;
+  font-size: 15px;
+}
+
+.dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--ok);
+  box-shadow: 0 0 8px var(--ok);
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.link {
+  padding: 3px 10px;
+  font-family: inherit;
+  font-size: 18px;
+  color: var(--accent);
+  text-decoration: none;
+  background: transparent;
+  border: 1px solid var(--accent);
+  cursor: pointer;
+}
+
+.link:hover {
+  background: var(--accent);
+  color: #fff;
+}
